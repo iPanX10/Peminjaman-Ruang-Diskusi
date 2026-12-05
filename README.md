@@ -19,7 +19,7 @@ Aplikasi web *full-stack* berbasis antarmuka terpadu (*single-panel*) untuk meng
 
 - **Frontend:** ReactJS (Vite), Tailwind CSS, Axios
 - **Backend:** Node.js, Express.js
-- **Database:** MySQL (`mysql2`)
+- **Database:** MySQL
 
 ## Struktur Proyek
 
