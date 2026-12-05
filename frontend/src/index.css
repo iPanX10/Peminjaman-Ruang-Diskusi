@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* 1. Variabel Warna & Tema Dasar Aplikasi */
+:root {
+  --bg-utama: #f1f5f9;
+  --warna-primer: #2563eb;
+  --warna-sukses: #059669;
+  --teks-utama: #1e293b;
+}
+
+/* 2. Pengaturan Dasar Halaman & Tipografi */
+body {
+  background-color: var(--bg-utama);
+  color: var(--teks-utama);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 3. Kustomisasi Scrollbar untuk Daftar Peminjaman Aktif */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e2e8f0;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* 4. Efek Animasi Muncul Halus untuk Notifikasi & Kartu */
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-notif {
+  animation: fadeInSlide 0.25s ease-out forwards;
+}
