@@ -26,13 +26,13 @@ Aplikasi web *full-stack* berbasis antarmuka terpadu (*single-panel*) untuk meng
 ```text
 ├── backend/
 │   ├── config/
-│   │   └── db.js          # Konfigurasi koneksi pool MySQL
+│   │   └── db.js          # Konfigurasi koneksi MySQL
 │   ├── server.js          # REST API & logika pengacakan loker
 │   └── package.json
 ├── frontend/
 │   ├── src/
-│   │   ├── App.jsx        # Antarmuka utama 1 panel & integrasi API
-│   │   ├── index.css      # Konfigurasi Tailwind CSS & styling kustom
+│   │   ├── App.jsx        # Antarmuka utama & integrasi API
+│   │   ├── index.css      # Konfigurasi Tailwind CSS & styling
 │   │   └── main.jsx
 │   ├── vite.config.js
 │   └── package.json
